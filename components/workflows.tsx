@@ -45,7 +45,7 @@ export default function Workflows() {
                       <span className="bg-gradient-to-r from-indigo-500 to-indigo-200 bg-clip-text text-transparent">Seroo Delima</span>
                     </span>
                   </div>
-                  <p className="text-indigo-200/65">Manjakan lidahmu dengan minuman berkualitas dan jadilah bagian dari bisnis yang berkembang bersama Seroo.</p>
+                  <p className="text-indigo-200/65">Manjakan lidahmu dengan minuman berkualitas dan jadilah bagian dari bisnis yang berkembang bersama Seroo. Buka dari jam 08:00 - 23:00!</p>
                 </div>
               </div>
             </a>
@@ -73,7 +73,7 @@ export default function Workflows() {
                       <span className="bg-gradient-to-r from-indigo-500 to-indigo-200 bg-clip-text text-transparent">Seroo Kualu</span>
                     </span>
                   </div>
-                  <p className="text-indigo-200/65">Tingkatkan pengalaman pelanggan dengan minuman berkualitas. Mari berkolaborasi dan tumbuh bersama kami.</p>
+                  <p className="text-indigo-200/65">Tingkatkan pengalaman pelanggan dengan minuman berkualitas. Mari berkolaborasi dan tumbuh bersama kami. Buka dari jam 08:00 - 23:00</p>
                 </div>
               </div>
             </a>
@@ -101,7 +101,7 @@ export default function Workflows() {
                       <span className="bg-gradient-to-r from-indigo-500 to-indigo-200 bg-clip-text text-transparent">Seroo Mustika</span>
                     </span>
                   </div>
-                  <p className="text-indigo-200/65">Yuk, jadi bagian dari tren! Minuman enak, promosi asik, peluang bisnis menarik.</p>
+                  <p className="text-indigo-200/65">Yuk, jadi bagian dari tren! Minuman enak, promosi asik, peluang bisnis menarik. Buka dari jam 08:00 - 23:00</p>
                 </div>
               </div>
             </a>
